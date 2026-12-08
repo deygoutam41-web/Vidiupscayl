@@ -11,7 +11,7 @@ const MyApp = ({ Component, pageProps }: AppProps) => {
   return (
     <>
       <Head>
-        <title>Upscayl</title>
+        <title>VIDI Upscayl</title>
       </Head>
       <base href="./" />
 
