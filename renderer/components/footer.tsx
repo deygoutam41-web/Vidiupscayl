@@ -22,7 +22,7 @@ function Footer() {
         {t("FOOTER.COPYRIGHT")} {new Date().getFullYear()} -{" "}
         <a
           className="font-bold"
-          href="https://github.com/upscayl/upscayl"
+          href="https://github.com/deygoutam41-web/Vidiupscayl"
           target="_blank"
         >
           {t("TITLE")}
@@ -31,7 +31,7 @@ function Footer() {
       <p>
         {t("FOOTER.TITLE")}
         <a
-          href="https://github.com/upscayl"
+          href="https://github.com/deygoutam41-web"
           className="font-bold"
           target="_blank"
         >
